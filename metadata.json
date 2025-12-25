@@ -1,0 +1,7 @@
+{
+  "name": "Luxury Christmas Tree - PIPI",
+  "description": "A high-end, interactive 3D Christmas experience featuring particle systems, instanced geometry, and AI hand gesture control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
